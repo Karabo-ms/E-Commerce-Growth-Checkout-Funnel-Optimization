@@ -1,0 +1,256 @@
+customer_id,customer_name,city,phone_raw,signup_date
+1001,Thandeka Biyela,Johannesburg,27771644825,2026/03/12
+1002,Masego Mokone,Johannesburg,27665737657,2026/01/27
+1003,Nwabisa le Roux,Gqeberha,27781650134,2026/01/23
+1004,Thulisile Ferreira,Johannesburg,758509126,2026/01/24
+1005,Nandiwe Vilakazi,Cape Town,27658690184,2026/01/07
+1006,Lihle Sithole,Durban,27750658074,2026/06/29
+1007,Thobile Mothibi,Johannesburg,746281615,2026/05/31
+1008,Siyabonga Mncube,Pretoria,27674676249,2026/02/10
+1009,Dikeledi Nkomo,Johannesburg,787405367,2026/02/09
+1010,Mzi Mthethwa,Johannesburg,657797847,2026/04/08
+1011,Mthokozisi Johnson,Pretoria,625962105,2026/06/04
+1012,Khanyisile Vilakazi,Durban,27671006778,2026/05/18
+1013,Siyabonga Mabaso,Johannesburg,633507767,2026/03/17
+1014,Megan Mofokeng,Durban,27822641619,2026/04/03
+1015,Zimkhitha Mofokeng,Durban,27754981787,2026/01/12
+1016,Kea Kruger,Pretoria,27777506521,2026/01/21
+1017,Morne Zulu,Gqeberha,27829597602,2026/04/08
+1018,Palesa Seema,Durban,674617971,2026/04/04
+1019,Itumeleng Steyn,Cape Town,643662126,2026/06/21
+1020,Mmakgosi Dlamini,Stellenbosch,27671666312,2026/06/15
+1021,David Smit,Durban,27619166965,2026/05/17
+1022,Noloyiso Ferreira,Johannesburg,27795723485,2026/04/08
+1023,Nandi Nkosi,Durban,27672463567,2026/02/26
+1024,Lukhanyo Swart,Pretoria,783774738,2026/01/15
+1025,Tebogo Zwane,Pretoria,27661484623,2026/04/13
+1026,Sakhile Nare,Johannesburg,27671871145,2026/05/26
+1027,Luthando Hadebe,Johannesburg,27835248142,2026/06/17
+1028,Lungile Botha,Gqeberha,734011371,2026/06/14
+1029,Zodwa Mahlangu,Johannesburg,27723172106,2026/03/05
+1030,Kagiso van Zyl,Cape Town,27799981457,2026/05/30
+1031,Inga Moleko,Cape Town,27715006828,2026/02/26
+1032,Lindiwe Olivier,Cape Town,27637133144,2026/01/13
+1033,Nokuthula Mkhize,Johannesburg,27831150553,2026/02/10
+1034,Inga Venter,Cape Town,27812622184,2026/01/17
+1035,Mandla Meyer,Cape Town,703285188,2026/04/30
+1036,Vuyokazi Motsamai,Soweto,742033050,2026/01/03
+1037,Neo Steyn,Johannesburg,27782612186,2026/05/18
+1038,Sipho Khumalo,Pretoria,801562225,2026/03/29
+1039,Katlego Mokone,Cape Town,629944558,2026/04/27
+1040,Kea Sangweni,Gqeberha,27600871157,2026/03/09
+1041,Siyabonga Mofokeng,Cape Town,27734375061,2026/01/28
+1042,Thapelo Davids,Johannesburg,27833678049,2026/06/13
+1043,Tumelo Cele,Johannesburg,27736274717,2026/04/06
+1044,Sandile Steyn,Cape Town,27804684934,2026/05/16
+1045,Sive Pretorius,Cape Town,27846556221,2026/05/06
+1046,Anele Hadebe,Stellenbosch,27605228248,2026/03/20
+1047,Warren Buthelezi,Johannesburg,27664277491,2026/05/26
+1048,Bianca Khumalo,Durban,27621141184,2026/01/18
+1049,Natasha van der Walt,Pretoria,27804172588,2026/02/02
+1050,Sive Seema,Soweto,777100512,2026/02/12
+1051,Tshegofatso Nare,Gqeberha,27671150596,2026/04/19
+1052,Nompilo Shabalala,Pretoria,27656854146,2026/06/26
+1053,Karabo Ndlovu,Johannesburg,27653996077,2026/06/21
+1054,Tebogo Marais,Cape Town,774450312,2026/05/13
+1055,Thabo Modise,Johannesburg,27721194888,2026/01/17
+1056,Nokuthula Masilo,Cape Town,27690754153,2026/02/28
+1057,Lerato Molefe,Johannesburg,27757958191,2026/06/11
+1058,Precious Johnson,Johannesburg,27615803806,2026/01/09
+1059,Dumisani Nkadimeng,Johannesburg,830756620,2026/03/02
+1060,Puleng van der Walt,Cape Town,27674753171,2026/05/19
+1061,Noluthando Mokgosi,Stellenbosch,27635517190,2026/05/27
+1062,Mpho Mkhwanazi,Johannesburg,754675636,2026/05/02
+1063,Thandiwe Botha,Johannesburg,816760825,2026/01/25
+1064,Tsholofelo Maseko,Cape Town,776894335,2026/04/16
+1065,Sthabile Joubert,Johannesburg,27725365979,2026/06/17
+1066,Musa Mokone,Johannesburg,27773457556,2026/03/28
+1067,Thandeka Phiri,Johannesburg,27814907415,2026/02/18
+1068,Zodwa de Villiers,Johannesburg,743958110,2026/02/16
+1069,Nicole Cele,Johannesburg,674771393,2026/01/20
+1070,Lerato Sangweni,Johannesburg,27718952003,2026/06/16
+1071,Amogelang Ngwenya,Soweto,27745112968,2026/03/02
+1072,Siyamthanda de Villiers,Cape Town,644643798,2026/02/24
+1073,Masechaba Masuku,Stellenbosch,832102823,2026/02/12
+1074,Vuyokazi Nare,Mbombela,27701729822,2026/03/09
+1075,Musa Mbatha,Johannesburg,848710300,2026/06/28
+1076,Nosipho Zulu,Durban,27796093527,2026/05/05
+1077,Nosihle Olivier,Johannesburg,27641552957,2026/01/15
+1078,Khotso Buthelezi,Cape Town,27755472524,2026/03/22
+1079,Mzi Abrahams,Cape Town,27615345186,2026/05/09
+1080,Zodwa Nkosi,Johannesburg,27846796102,2026/05/11
+1081,Vusi Mogale,Johannesburg,27621504757,2026/01/18
+1082,Michael Smit,Cape Town,27781250988,2026/05/26
+1083,Sarah Mabena,Cape Town,27666092929,2026/06/08
+1084,Kayla Nkosi,Durban,622007253,2026/05/25
+1085,Minenhle Davids,Stellenbosch,740333417,2026/02/22
+1086,Yamkela Mthethwa,Johannesburg,27779778197,2026/03/09
+1087,Nompilo Khumalo,Durban,27706242954,2026/03/18
+1088,Bheki Coetzee,Stellenbosch,722735287,2026/01/19
+1089,Puseletso Zulu,Durban,602500599,2026/05/25
+1090,Nyaniso Mhlongo,Cape Town,27626838513,2026/05/10
+1091,Busi Mokoena,Stellenbosch,27671189194,2026/01/18
+1092,Lindi Mofokeng,Cape Town,27836027308,2026/02/10
+1093,Itumeleng Marais,Durban,27717624274,2026/06/06
+1094,Andile Gumede,Cape Town,27816654241,2026/06/20
+1095,Lukhanyo van Zyl,Johannesburg,27819339721,2026/06/19
+1096,Lukhanyo van der Walt,Johannesburg,27627806289,2026/01/28
+1097,Busi Nkomo,Johannesburg,27799290961,2026/03/14
+1098,Dikeledi Radebe,Durban,27762357770,2026/02/22
+1099,Nompilo Zwane,Gqeberha,27784548605,2026/05/10
+1100,Siyanda Sithole,Stellenbosch,731139270,2026/01/14
+1101,Themba September,Cape Town,27624776180,2026/03/12
+1102,Busi Maseko,Johannesburg,27611834450,2026/02/03
+1103,Neo Zwane,Johannesburg,771023819,2026/04/24
+1104,Liyabona Ndlovu,Cape Town,27748090585,2026/01/03
+1105,Kelebogile Sithole,Soweto,27630030916,2026/06/26
+1106,Sandile Mahlase,Cape Town,27842646478,2026/04/05
+1107,Natasha Davids,Johannesburg,27756366221,2026/02/02
+1108,Nceba Mahlangu,Cape Town,611228349,2026/01/11
+1109,Kagiso Mkhabela,Johannesburg,841303244,2026/03/05
+1110,Nqobile Zwane,Cape Town,27779028575,2026/05/24
+1111,Aiden Swart,Soweto,837333101,2026/02/09
+1112,Amahle Mabaso,Gqeberha,27848507833,2026/02/15
+1113,Zanele Meyer,Johannesburg,836603361,2026/03/27
+1114,Mariska de Villiers,Pretoria,810020274,2026/03/05
+1115,Mmakgosi Marais,Pretoria,27671620112,2026/01/28
+1116,Bheki Molefe,Gqeberha,27702687761,2026/02/26
+1117,Chantelle Cele,Johannesburg,653572423,2026/02/28
+1118,Noluthando Ferreira,Durban,27659840585,2026/04/13
+1119,Nokwazi September,Gqeberha,688117146,2026/03/13
+1120,Mokgadi Vilakazi,Cape Town,27694260071,2026/06/23
+1121,Dikeledi Brown,Johannesburg,27826468568,2026/01/08
+1122,Mzi Coetzee,Johannesburg,630961814,2026/03/09
+1123,Thulisile Williams,Cape Town,27610269588,2026/03/30
+1124,Chantelle Mofokeng,Cape Town,795567325,2026/05/11
+1125,Luyanda Seema,Gqeberha,631043429,2026/02/18
+1126,Amahle Molefe,Durban,27668376552,2026/01/01
+1127,Thabo Radebe,Durban,27739565055,2026/06/21
+1128,Michelle Mbatha,Cape Town,652891215,2026/06/20
+1129,Kwezi Gumede,Durban,847167544,2026/06/19
+1130,Themba Mhlongo,Durban,27827637369,2026/03/18
+1131,Johan Nkomo,Durban,736129661,2026/03/25
+1132,Phumzile Mahlangu,Johannesburg,27708018531,2026/02/02
+1133,Lwandile Pretorius,Durban,651496683,2026/04/08
+1134,Itumeleng Nel,Stellenbosch,27781816150,2026/06/07
+1135,Charlene Olivier,Cape Town,752768029,2026/01/01
+1136,Bongani Fourie,Johannesburg,681570811,2026/05/29
+1137,Siyabonga Hadebe,Johannesburg,27762849474,2026/04/24
+1138,Thobile Ndlovu,Johannesburg,27718691366,2026/05/02
+1139,Khumo Venter,Johannesburg,27813066723,2026/01/22
+1140,Nicole Phiri,Durban,27676178333,2026/06/08
+1141,Yamkela Mthembu,Pretoria,27689976413,2026/03/02
+1142,Boitumelo Gouws,Johannesburg,780602212,2026/02/20
+1143,Keegan Biyela,Johannesburg,27639555028,2026/05/02
+1144,Liyabona Sibiya,Cape Town,27764087607,2026/06/11
+1145,Natasha Hadebe,Durban,27754530480,2026/04/09
+1146,Nadia Mokgosi,Johannesburg,732708361,2026/06/17
+1147,Lihle Gouws,Gqeberha,27784582236,2026/01/28
+1148,Sinenhlanhla Abrahams,Johannesburg,808955637,2026/06/28
+1149,Liyabona Motsamai,Johannesburg,739038225,2026/03/05
+1150,Leroy Mogale,Cape Town,27846281480,2026/04/29
+1151,Leandre Van Wyk,Mbombela,27779201532,2026/06/02
+1152,Kamohelo Molefe,Durban,685174021,2026/05/10
+1153,Nceba Ntuli,Cape Town,27714552349,2026/02/10
+1154,Tshepo van der Merwe,Cape Town,799623487,2026/03/05
+1155,Bongiwe Abrahams,Johannesburg,27825448976,2026/05/14
+1156,Noluthando Mthethwa,Johannesburg,27730083021,2026/04/23
+1157,Mzi Mkhabela,Johannesburg,27620799279,2026/03/11
+1158,Bongiwe Steyn,Gqeberha,690153387,2026/01/21
+1159,Aiden Khumalo,Johannesburg,27637144504,2026/06/27
+1160,Lethabo de Villiers,Johannesburg,27641018350,2026/04/17
+1161,Bontle Joubert,Cape Town,709414123,2026/04/17
+1162,Charlene Nare,Pretoria,27616714325,2026/04/10
+1163,Bontle Sibiya,Soweto,27842890728,2026/01/06
+1164,Amahle Steyn,Cape Town,27829977253,2026/01/02
+1165,Mzi Jacobs,Pretoria,694424535,2026/04/18
+1166,Lindiwe Venter,Durban,27744477482,2026/06/04
+1167,Rethabile Mofokeng,Cape Town,27841004398,2026/03/11
+1168,Nobuhle Sangweni,Johannesburg,716993829,2026/03/28
+1169,Bianca Mbatha,Pretoria,27779549395,2026/02/12
+1170,Nqobile Ramokgopa,Stellenbosch,825621520,2026/06/09
+1171,Mandla Mofokeng,Stellenbosch,27743377721,2026/06/01
+1172,Zuko Sithole,Johannesburg,27751502819,2026/06/14
+1173,Charlene Molefe,Gqeberha,27715054864,2026/02/16
+1174,Jesse Mthethwa,Cape Town,613498178,2026/02/24
+1175,Luyanda Erasmus,Johannesburg,722057421,2026/04/08
+1176,Amahle Nkosi,Johannesburg,674693941,2026/01/21
+1177,Sipho Swart,Durban,27726247030,2026/01/14
+1178,Bontle Mthembu,Durban,27693941764,2026/06/16
+1179,Lwandile Adams,Soweto,27610806711,2026/02/21
+1180,Sarah Zwane,Durban,27825278779,2026/03/03
+1181,Gugu Radebe,Durban,633882185,2026/05/25
+1182,Molefe Masuku,Durban,658509411,2026/04/05
+1183,Ashleigh Erasmus,Durban,27645040555,2026/01/30
+1184,Bulelwa Botha,Soweto,27808786918,2026/01/28
+1185,Kelebogile Biyela,Stellenbosch,27755339501,2026/05/28
+1186,Bongani Morris,Cape Town,781824027,2026/02/20
+1187,Tebogo Ngwenya,Durban,27620400148,2026/06/10
+1188,Nompumelelo Mkhwanazi,Durban,27665189385,2026/03/19
+1189,Ryan Gumede,Durban,27828248853,2026/01/31
+1190,Ryan Adams,Pretoria,27813735615,2026/03/30
+1191,Khanyisile Modise,Durban,743007713,2026/01/18
+1192,Inga Mkhwanazi,Johannesburg,27735817815,2026/04/18
+1193,Itumeleng Abrahams,Johannesburg,820742774,2026/04/03
+1194,Musa Mhlongo,Durban,770613577,2026/04/22
+1195,Nobuhle Tshabalala,Cape Town,27647281404,2026/06/16
+1196,Jabulani Dube,Pretoria,27672499690,2026/05/18
+1197,Lerato Van Wyk,Cape Town,807941230,2026/06/01
+1198,Refilwe Marais,Gqeberha,672046879,2026/01/23
+1199,Masego Buthelezi,Johannesburg,674874230,2026/04/29
+1200,Thabo Gouws,Durban,27752967849,2026/03/28
+1201,Aphiwe Mbatha,Gqeberha,607704096,2026/02/16
+1202,Simphiwe Molefe,Cape Town,27730875689,2026/03/08
+1203,Thandiwe Mahlase,Gqeberha,691359012,2026/06/29
+1204,Megan Motsepe,Cape Town,836252016,2026/05/13
+1205,Yamkela Visser,Johannesburg,27651286319,2026/04/15
+1206,Mothusi Nare,Pretoria,27731151617,2026/06/26
+1207,Khumo Meyer,Durban,27727800270,2026/04/25
+1208,Naledi Mkhabela,Johannesburg,27812851297,2026/02/26
+1209,Bulelwa Phiri,Johannesburg,27708555600,2026/06/19
+1210,Nompumelelo Mkhabela,Cape Town,756110139,2026/05/16
+1211,Jabulani Ntuli,Mbombela,692276672,2026/05/21
+1212,Neo Mofokeng,Durban,688796113,2026/03/11
+1213,Refentse Radebe,Johannesburg,682308482,2026/02/19
+1214,Vusi Steyn,Durban,27684704256,2026/06/26
+1215,Tlotlo Olivier,Johannesburg,27649700783,2026/05/04
+1216,Nyaniso Khumalo,Cape Town,27674222303,2026/05/15
+1217,Sthabile Nkomo,Mbombela,760199794,2026/02/19
+1218,Ryan de Villiers,Cape Town,27679523054,2026/03/19
+1219,Zodwa Botha,Cape Town,27603797922,2026/03/12
+1220,Lwandile Mofokeng,Cape Town,27612218027,2026/06/28
+1221,Londiwe van Zyl,Gqeberha,27633897892,2026/05/06
+1222,Nolubabalo Motaung,Cape Town,27627538160,2026/05/01
+1223,Itumeleng Mthethwa,Johannesburg,728503866,2026/01/14
+1224,Siyamthanda Moleko,Johannesburg,667774150,2026/01/17
+1225,Bheki Cele,Johannesburg,707564084,2026/06/11
+1226,Mihlali Mokgosi,Johannesburg,27784267793,2026/05/25
+1227,Mxolisi Mkhwanazi,Mbombela,27681560225,2026/01/31
+1228,Siyamthanda Mabaso,Durban,749806588,2026/06/08
+1229,Leandre Abrahams,Cape Town,27660582428,2026/04/24
+1230,Lindiwe Sibiya,Mbombela,27679820122,2026/03/20
+1231,Brandon Fourie,Johannesburg,27752640310,2026/01/26
+1232,Aphiwe Ngwenya,Durban,27804745682,2026/03/09
+1233,Nompumelelo Sangweni,Johannesburg,27777282329,2026/02/14
+1234,Johan Mkhize,Johannesburg,27748174290,2026/04/15
+1235,Phumzile Sithole,Cape Town,27720931166,2026/03/16
+1236,Sive Marais,Johannesburg,27608761695,2026/03/14
+1237,Precious Sithole,Johannesburg,788706784,2026/03/01
+1238,Yamkela Motsepe,Pretoria,848010483,2026/06/10
+1239,Chantelle Dube,Pretoria,27758320436,2026/02/20
+1240,Megan Sangweni,Cape Town,27714122373,2026/06/15
+1241,Mmakgosi Nare,Pretoria,639994036,2026/01/19
+1242,Vuyiswa Morris,Pretoria,27616008964,2026/06/02
+1243,Nyaniso van der Walt,Stellenbosch,27801046807,2026/04/23
+1244,Rethabile Khumalo,Durban,633380930,2026/06/29
+1245,Luthando Mkhwanazi,Cape Town,708047557,2026/05/07
+1246,Nompumelelo Nkosi,Cape Town,27717510001,2026/04/21
+1247,Kwezi Zulu,Durban,797174949,2026/01/07
+1248,Khanyisile Mkhabela,Soweto,27624515374,2026/05/28
+1249,Lihle Sibiya,Mbombela,27757604611,2026/06/22
+1250,Siyamthanda Mogale,Cape Town,820498586,2026/02/14
+1251,Kyle Modise,Durban,27726299102,2026/03/13
+1252,Charlene Mahlangu,Cape Town,27648718120,2026/05/06
+1253,Charlene Gouws,Johannesburg,624492696,2026/03/27
+1254,Lethabo Mthethwa,Johannesburg,27686183419,2026/02/11
+1255,Thulisile Nkosi,Durban,688530997,2026/03/15
