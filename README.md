@@ -102,9 +102,9 @@ The Power BI semantic model follows a **1-to-Many Star Schema** centred around c
 
 | Metric | Formula / SQL Logic | Business Purpose |
 | :--- | :--- | :--- |
-| **Total Revenue (ZAR)** | `SUM(order_value_zar)` where `stage = '4_success'` | Tracks realized gross merchandise value. |
+| **Total Revenue** | `SUM(order_value_zar)` where `stage = '4_success'` | Tracks realized gross merchandise value. |
 | **Overall Conversion Rate** | `DIVIDE([Successful Orders], [Total Sessions], 0)` | Measures end-to-end cart-to-cash efficiency. |
-| **Failed Payment Leakage (ZAR)** | `SUM(order_value_zar)` where `status_code = 'Failed'` | Quantifies direct Rand losses at the payment gateway. |
+| **Failed Payment Leakage** | `SUM(order_value_zar)` where `status_code = 'Failed'` | Quantifies direct Rand losses at the payment gateway. |
 | **Payment Failure Rate** | `DIVIDE([Failed_Payments], [Payment_Attempts], 0)` | Isolates technical or authorization friction at checkout. |
 | **Revenue at Risk (Slipping VIP)** | `SUM(monetary_zar)` where `segment = 'Slipping VIP'` | Highlights historical spend tied to slipping repeat buyers. |
 
@@ -139,8 +139,8 @@ The Power BI semantic model follows a **1-to-Many Star Schema** centred around c
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com
-   cd sa-ecommerce-analytics
+   git clone 
+   https://github.com/Karabo-ms/sa-ecommerce-checkout-funnel-and-rfm-retention-analysis
    ```
 2. **Generate & clean the dataset:**
    ```bash
@@ -160,5 +160,5 @@ The Power BI semantic model follows a **1-to-Many Star Schema** centred around c
 **[Karabo Monewe]**  
 Aspiring Data Analyst | SQL • Power BI • Excel • Python  
 - [[LinkedIn URL](https://www.linkedin.com/in/karabo-monewe-50b62b171/)]
-- [Portfolio / GitHub profile URL]
+- [[Portfolio / GitHub profile URL](https://github.com/Karabo-ms/sa-ecommerce-checkout-funnel-and-rfm-retention-analysis)]
 - [Email](Karabo.monewe@gmail.com)]
