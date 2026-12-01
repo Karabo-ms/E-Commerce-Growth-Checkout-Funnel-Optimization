@@ -108,7 +108,12 @@ The Power BI semantic model follows a **1-to-Many Star Schema** centred around c
 | **Payment Failure Rate** | `DIVIDE([Failed_Payments], [Payment_Attempts], 0)` | Isolates technical or authorization friction at checkout. |
 | **Revenue at Risk (Slipping VIP)** | `SUM(monetary_zar)` where `segment = 'Slipping VIP'` | Highlights historical spend tied to slipping repeat buyers. |
 
-*(Insert 1–2 high-resolution PNG screenshots of your Power BI dashboard pages here once exported)*
+<img width="701" height="404" alt="checkout_funnel_summary" src="https://github.com/user-attachments/assets/4eb554ac-bbea-4042-985b-3289120316b5" />
+
+<img width="704" height="406" alt="checkout_funnel_optimization" src="https://github.com/user-attachments/assets/9598babd-d33f-424d-8bb1-74b7e1b8bd9a" />
+
+<img width="703" height="405" alt="rmf_segment_dashboard" src="https://github.com/user-attachments/assets/f9ddd00f-abed-4451-b963-3996e4d65885" />
+
 
 ---
 
@@ -149,7 +154,7 @@ The Power BI semantic model follows a **1-to-Many Star Schema** centred around c
    python scripts/clean_sa_phones.py
    ```
 3. **Execute SQL models:**
-   * Load `customers_cleaned.csv` and `checkout_funnel.csv` into PostgreSQL.
+   * Load `customers_cleaned.csv` and `checkout_funnel.csv` into Microsoft SQL Server.
    * Run `sql/funnel_and_gateway.sql` and `sql/rfm_segmentation.sql`.
 4. **Explore the Power BI Dashboard:**
    * Open `reports/ e-commerce_checkout_funnel_&_rfm_retention_dashboard.pbix` in Power BI Desktop and refresh the data source connections.
