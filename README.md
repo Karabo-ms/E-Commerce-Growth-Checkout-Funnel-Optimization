@@ -112,7 +112,8 @@ The Power BI semantic model follows a **1-to-Many Star Schema** centred around c
 
 <img width="704" height="406" alt="checkout_funnel_optimization" src="https://github.com/user-attachments/assets/9598babd-d33f-424d-8bb1-74b7e1b8bd9a" />
 
-<img width="703" height="405" alt="rmf_segment_dashboard" src="https://github.com/user-attachments/assets/f9ddd00f-abed-4451-b963-3996e4d65885" />
+<img width="739" height="401" alt="rfm_segment_dashboard" src="https://github.com/user-attachments/assets/628d0198-15ce-4c85-bdba-914b9ee214ef" />
+
 
 
 ---
